@@ -164,7 +164,7 @@ public class Main {
     private static void demoAdapterPattern(FinanciarService service, ContractRepo contractRepo) {
         IdContract idContract = contractRepo.findAll().get(0).getIdContract();
 
-        System.out.println("📝 USE CASE 1: Plată prin CARD (Stripe Adapter)");
+        System.out.println("USE CASE 1: Plată prin CARD (Stripe Adapter)");
         Factura factura1 = service.genereazaFactura(
                 idContract, 500.0, LocalDate.now(), LocalDate.now().plusDays(30)
         );

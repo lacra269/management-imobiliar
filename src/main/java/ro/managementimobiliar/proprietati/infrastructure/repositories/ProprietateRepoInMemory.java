@@ -11,14 +11,14 @@ public class ProprietateRepoInMemory implements ProprietateRepo {
 
     private final Map<String, Proprietate> storage = new ConcurrentHashMap<>();
 
-    // ✅ CORESPUNDE interfeței
+    //  CORESPUNDE interfeței
     @Override
     public void save(Proprietate proprietate) {
         storage.put(proprietate.getIdProprietate().value(), proprietate);
         System.out.println("✓ Proprietate salvată: " + proprietate.getAdresa());
     }
 
-    // ✅ Optional
+    // Optional
     @Override
     public Optional<Proprietate> findById(IdProprietate id) {
         return Optional.ofNullable(storage.get(id.value()));

@@ -25,27 +25,19 @@ public abstract class GeneratorRaport {
         return creeazaRaport(dataStart, dataEnd, dateProcesate);
     }
 
-    /**
-     * Hook method - poate fi suprascris de subclase
-     */
+
     protected Object colecteazaDate(LocalDate dataStart, LocalDate dataEnd) {
         return null; // Default implementation
     }
 
-    /**
-     * Hook method - poate fi suprascris de subclase
-     */
+
     protected Object proceseazaDate(Object date) {
         return date; // Default implementation
     }
 
-    /**
-     * FACTORY METHOD - Fiecare subclasă implementează crearea specifică
-     */
+
     protected abstract IRaport creeazaRaport(LocalDate dataStart, LocalDate dataEnd, Object date);
 
-    /**
-     * Hook method pentru tip raport (logging)
-     */
+
     protected abstract String getTipRaport();
 }

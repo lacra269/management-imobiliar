@@ -10,7 +10,7 @@ import java.time.LocalDate;
 import java.util.*;
 
 /**
- * ⭐ Application Service care FOLOSEȘTE ADAPTER PATTERN
+ *  Application Service care FOLOSEȘTE ADAPTER PATTERN
  * Pattern-ul E INTEGRAT în logica business, NU demonstrat standalone
  */
 public class FinanciarService {
@@ -23,7 +23,7 @@ public class FinanciarService {
         this.facturaRepo = facturaRepo;
         this.plataRepo = plataRepo;
 
-        // ⭐ ADAPTER PATTERN - Inițializare procesoare
+        //  ADAPTER PATTERN - Inițializare procesoare
         this.procesoare = new HashMap<>();
         procesoare.put(MetodaPlata.CARD, new StripeAdapter());
         procesoare.put(MetodaPlata.PAYPAL, new PayPalAdapter());
@@ -41,7 +41,7 @@ public class FinanciarService {
     }
 
     /**
-     * ⭐ USE CASE: Procesare Plată prin Adapter
+     *  USE CASE: Procesare Plată prin Adapter
      * ADAPTER PATTERN - Interfață uniformă pentru API-uri diferite
      */
     public Plata proceseazaPlata(IdFactura idFactura,
@@ -55,13 +55,13 @@ public class FinanciarService {
             throw new RuntimeException("Factura nu poate fi plătită");
         }
 
-        // 2. ⭐ ADAPTER PATTERN - Selectare procesor
+        // 2.  ADAPTER PATTERN - Selectare procesor
         IProcesorPlata procesor = procesoare.get(metodaPlata);
         if (procesor == null) {
             throw new RuntimeException("Metodă de plată nesuportată");
         }
 
-        // 3. ⭐ ADAPTER PATTERN - Apel uniform indiferent de API
+        // 3.  ADAPTER PATTERN - Apel uniform indiferent de API
         boolean succes = procesor.proceseazaPlata(
                 factura.getSuma(),
                 detalii.getOrDefault("currency", "EUR"),

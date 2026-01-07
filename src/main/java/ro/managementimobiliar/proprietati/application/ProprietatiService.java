@@ -9,7 +9,7 @@ import ro.managementimobiliar.proprietati.domain.strategy.*;
 import java.time.LocalDate;
 
 /**
- * ⭐ Application Service care FOLOSEȘTE STRATEGY PATTERN
+ * Application Service care FOLOSEȘTE STRATEGY PATTERN
  * Pattern-ul este integrat în logica de business (DDD)
  */
 public class ProprietatiService {
@@ -24,7 +24,7 @@ public class ProprietatiService {
     }
 
     /**
-     * ⭐ USE CASE: Creare contract de închiriere
+     *  USE CASE: Creare contract de închiriere
      * Folosește Strategy Pattern pentru calcul chirie
      */
     public ContractInchiriere creeazaContract(IdProprietate idProprietate,
@@ -57,7 +57,7 @@ public class ProprietatiService {
                 proprietate.getPretChirie()
         );
 
-        // 3. ⭐ Strategy Pattern
+        // 3. Strategy Pattern
         IStrategieCalculChirie strategie = selecteazaStrategie(
                 tipChirie,
                 proprietate.getPretChirie(),
@@ -76,7 +76,7 @@ public class ProprietatiService {
     }
 
     /**
-     * ⭐ Strategy Pattern – selectare strategie bazată pe business logic
+     * Strategy Pattern – selectare strategie bazată pe business logic
      */
     private IStrategieCalculChirie selecteazaStrategie(TipChirie tipChirie,
                                                        double pretBaza,

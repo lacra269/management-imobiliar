@@ -13,6 +13,6 @@ public interface ClientRepo {
 
     void update(Client client);
 
-    // ✅ Adăugat findAll pentru Main.java
+    // Adăugat findAll pentru Main.java
     List<Client> findAll();
 }

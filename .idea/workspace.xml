@@ -4,7 +4,23 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7efee8bd-c4e0-4696-b1f1-a10f2cd3f99d" name="Changes" comment="" />
+    <list default="true" id="7efee8bd-c4e0-4696-b1f1-a10f2cd3f99d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/clienti/domain/repositories/ClientRepo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/clienti/domain/repositories/ClientRepo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/application/FinanciarService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/application/FinanciarService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/domain/rapoarte/GeneratorRaport.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/domain/rapoarte/GeneratorRaport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalPaymentGateway.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalPaymentGateway.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalPaymentRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalPaymentRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalRefund.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalRefund.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalTransaction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/PayPalTransaction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/StripeChargeResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/StripeChargeResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/StripePaymentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/StripePaymentService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/StripeRefundResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/StripeRefundResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/TransferBancarService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/TransferBancarService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/TransferResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/TransferResult.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/TransferStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/financiar/infrastructure/external/TransferStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/proprietati/application/ProprietatiService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ro/managementimobiliar/proprietati/application/ProprietatiService.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
